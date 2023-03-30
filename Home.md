@@ -6,4 +6,4 @@ Hola mundo
 
 #### Para + info
 
-Contacta aquí
+[Escribame aquí](Contact)
